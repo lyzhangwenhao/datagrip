@@ -1,4 +1,4 @@
-set @agg_no = 'AGG20260519000001';
+set @agg_no = 'AGG20260624000021';
 
 -- 聚合单主表
 select *

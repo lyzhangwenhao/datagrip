@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/1.接口调用查询.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/2.聚合领料信息查询.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/3.收料信息查询.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/4.收料撤销.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/5.包装码更改.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/6.出库任务详情.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
     <file url="file://$PROJECT_DIR$/sql优化.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
     <file url="file://$PROJECT_DIR$/sql优化2.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
     <file url="file://$PROJECT_DIR$/慢sql监控.sql" value="6489a47a-52ad-48c1-8687-e0d749b2dd8e" />
     <file url="file://$PROJECT_DIR$/慢sql监控_1.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
-    <file url="file://$PROJECT_DIR$/聚合领料信息查询.sql.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/收料信息查询.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/收料撤销.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
+    <file url="file://$PROJECT_DIR$/聚合领料信息查询.sql" value="e32073d9-18ba-4412-ac79-e70da882b64a" />
   </component>
 </project>
